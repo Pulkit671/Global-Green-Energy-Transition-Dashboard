@@ -1,3 +1,4 @@
+![Global Green Energy Dashboard](Global_Green_Energy_Dashboard_Image.png)
 🌍⚡Global Green Energy Transition Index
 A comprehensive Tableau dashboard tracking the global shift toward renewable energy sources, investment trends, and environmental impacts between 2000 and 2023.
 
